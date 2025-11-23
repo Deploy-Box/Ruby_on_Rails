@@ -132,7 +132,7 @@ resource "azurerm_linux_virtual_machine" "azurerm_linux_virtual_machine-1" {
   provision_vm_agent                                     = true
   resource_group_name                                    = data.azurerm_resource_group.azurerm_resource_group-1.name
   secure_boot_enabled                                    = true
-  size                                                   = "Standard_B1s"
+  size                                                   = "Standard_B1ms"
   tags                                                   = {}
   vtpm_enabled                                           = true
   additional_capabilities {
